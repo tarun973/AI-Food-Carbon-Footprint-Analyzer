@@ -1,0 +1,24 @@
+{
+  "dev_mode": false,
+  "firebase": {
+    "api_key": "AIzaSyBvoV4jvzyYSC-qnxS4ghH6i0bsJOTLblo",
+    "service_account": {
+      "type": "service_account",
+      "project_id": "hacks-75bfb",
+      "private_key_id": "b79916f50bbfa69863af06783fc43d2709880fe6",
+      "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDfKowGL7sZ0Jz3\nxbk1kPSwT0aq5a0zRh93lk3+j7BJB35RngsNeiAnBWWZ3nE1AZmQpHCn6m8HxYdy\nsDv4nl+rn6OHw6WmOjjG/NBb6NqxOgPNIJYT8F9ePKs11/fpG7G1+UB+MX/UtFsH\nQpDVpmxerCNRkL9Mj3ZTeXFVT5OlrziCWYuSYHwHVSc9i2orDSoty9jQChLhbJrG\n/3qig4x9SNReNVbNH/yT8sdoPZZzlcg1GQbLs3ynTY4iAJaEfOtCGfcedCaabwVw\nTDPIN8qEM8mKNZjyk0x9pdUBlx9gi4Pwg1k5LYjyIVf3h1ecmU8abGP24xBPZWhi\n3pl/q2mXAgMBAAECggEAS5K7d27bhAr21RtitIahrkEyc7YyuJ3jExrVz8J2Fs0Q\nVHBaWtaEI+K6fOhs2t/vUqG1Os/ziKS2UTroHDH5wQNfHB8/rfKifpRntPA+euzk\nE6eY2yi4CxAthJ7d59WGkVLWqcV2fiATgXpj1M42fbr6fOkxNyqQDgWewR6hJ+Z0\nLWX7hKITVDgt95CKmnp+TXpmRK2GFPYUd4rFHUAmk2tFV2vCJVrap8/0IFieQ9A1\nqx8EszxgzoP5ehzujGxhU1ZstYkGeYribZunyChfev9OBL+6R/+JWOqe0FxjOQPz\no+gyVllfxeEj6NlVmn1epvAef2N6aDWSF82wUNu0eQKBgQDxx3SXyPRjhPjtVmTc\na2tyIUFFOjqFWEPzTS8FzDlesOu0XoUnfmiUYHplqKpeJR4crULELN6C2ngK5PJI\nIfv/EwmegYKNHRysMr2ooYyLMAovEwTo97G3LHgzLm6h1nR6XogFAdUiyzQHO6jk\nKcsSQ6CrOE9fpfMm/gZ9uNKLGQKBgQDsStSzWIALuaKsabVXp8bCky4iBevCLO34\nn10KxH/32r/jv+8CR5f38P/DEhfOglWf/exl1WWcjCGpEm3/eGo8f7gEXNAOUfDE\n9ZP41TgatPjCNV/67mWRRlAPqROVGEXlams84uVTS5pvB8n1smjPP4MoApTMv0su\n56iICX7gLwKBgE7JXCkKBvlXH3bXrE5Xgs/SHl7ctq01Mg9am3QcNKWyqVxBYMqZ\n2qJfPgNajwnWtpVJsHQU2v1xC6UhLgJrcJ6SKZRJR62MSweiEUOeQRoqMWddnz/7\nVyIFj7W977c1Fwe5PkHDcxy/ctjYjBStucrd1sF0vAjDHxUZuivFynYhAoGBAKsR\nthIt1W4ntH0sfsx6PCzsT270aG4JBzSDc+Hyx07TAS/K6if1WzF3OkOpGrE4rPMK\n7BYBu/HthgUYwag+LnOkZ75Iz5w+eJivzrRM8bRsJti7ucQ6yi+1/wqHdxTvINNq\nCz9maW63gpQ1yGJoCvdYXQUfcUkWiUDpGJt8fG2jAoGBAN1HPzAFDzz6QywkFHZj\nqzhPTJIkS2ur3XwvpR4ZNpKow66oupeeMBeoOJhAKcLVRLx4gef4W77+YyqY8m2M\nXpPHusoeCM4PwxODkDo474adY4GeZxgeGnyATKk3bsjBRWoJmxtxEPnOJYfurbgQ\nUZqLwEIzpu9CvXDIN9KjkVK/\n-----END PRIVATE KEY-----\n",
+      "client_email": "firebase-adminsdk-fbsvc@hacks-75bfb.iam.gserviceaccount.com",
+      "client_id": "111612154888646404352",
+      "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+      "token_uri": "https://oauth2.googleapis.com/token",
+      "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+      "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40hacks-75bfb.iam.gserviceaccount.com",
+      "universe_domain": "googleapis.com"
+    }
+  },
+  "google": {
+    "client_id": "",
+    "client_secret": "",
+    "redirect_uri": "http://localhost:8501/callback"
+  }
+}
